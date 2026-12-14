@@ -12,7 +12,7 @@
 		(comment 1 "by Yannick Vallée, ing.")
 	)
 	(lib_symbols
-		(symbol "YV-library:CAPA20U0Z35V0-00"
+		(symbol "YV-library:CAPA47U0Z25V0-00"
 			(pin_numbers
 				(hide yes)
 			)
@@ -36,7 +36,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "22uF"
+			(property "Value" "47uF"
 				(at 3.81 -0.762 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -69,7 +69,7 @@
 					)
 				)
 			)
-			(property "Description" "Cap Polymer Aluminum, 22uF, 35V, 820mA@100kHz, ±20% SMD,  1000hrs@125℃ , D5xL5.9mm, -55℃~+125℃"
+			(property "Description" "Cap Polymer Aluminum, 47uF, 25V, 1.7A@100kHz, ±20% SMD,  2000hrs@105℃ , D5xL5.9mm, -55℃~+125℃"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -80,7 +80,7 @@
 					)
 				)
 			)
-			(property "PartNumber" "35SVPK22M"
+			(property "PartNumber" "250AVCP470M0506"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -91,7 +91,7 @@
 					)
 				)
 			)
-			(property "LCSC" "C454605"
+			(property "LCSC" "C54864098"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -134,7 +134,7 @@
 					)
 				)
 			)
-			(symbol "CAPA20U0Z35V0-00_0_1"
+			(symbol "CAPA47U0Z25V0-00_0_1"
 				(polyline
 					(pts
 						(xy -2.032 0.762) (xy 2.032 0.762)
@@ -184,7 +184,7 @@
 					)
 				)
 			)
-			(symbol "CAPA20U0Z35V0-00_1_1"
+			(symbol "CAPA47U0Z25V0-00_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 2.794)
@@ -1143,7 +1143,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "YV-library:Diode-DK24"
+		(symbol "YV-library:DIO-000-001"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1286,7 +1286,7 @@
 					)
 				)
 			)
-			(symbol "Diode-DK24_0_1"
+			(symbol "DIO-000-001_0_1"
 				(polyline
 					(pts
 						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
@@ -1324,7 +1324,7 @@
 					)
 				)
 			)
-			(symbol "Diode-DK24_1_1"
+			(symbol "DIO-000-001_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
@@ -1364,7 +1364,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "YV-library:Ferrite-BWVS00505030"
+		(symbol "YV-library:FBD2R90Z4A00-00"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1496,7 +1496,7 @@
 					)
 				)
 			)
-			(symbol "Ferrite-BWVS00505030_0_1"
+			(symbol "FBD2R90Z4A00-00_0_1"
 				(arc
 					(start 0 2.54)
 					(mid 0.6323 1.905)
@@ -1690,7 +1690,7 @@
 					)
 				)
 			)
-			(symbol "Ferrite-BWVS00505030_1_1"
+			(symbol "FBD2R90Z4A00-00_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -1730,7 +1730,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "YV-library:IC-LT1963AEST-3.3"
+		(symbol "YV-library:PWR-000-001"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1855,7 +1855,7 @@
 					)
 				)
 			)
-			(symbol "IC-LT1963AEST-3.3_0_1"
+			(symbol "PWR-000-001_0_1"
 				(rectangle
 					(start -7.62 5.08)
 					(end 7.62 -5.08)
@@ -1868,7 +1868,7 @@
 					)
 				)
 			)
-			(symbol "IC-LT1963AEST-3.3_1_1"
+			(symbol "PWR-000-001_1_1"
 				(pin power_in line
 					(at -10.16 2.54 0)
 					(length 2.54)
@@ -1926,7 +1926,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "YV-library:IND10U0Z1A20-00"
+		(symbol "YV-library:IND10U0Z1A50-00"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2046,7 +2046,7 @@
 					)
 				)
 			)
-			(symbol "IND10U0Z1A20-00_0_1"
+			(symbol "IND10U0Z1A50-00_0_1"
 				(arc
 					(start 0 2.54)
 					(mid 0.6323 1.905)
@@ -2096,7 +2096,7 @@
 					)
 				)
 			)
-			(symbol "IND10U0Z1A20-00_1_1"
+			(symbol "IND10U0Z1A50-00_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -2136,7 +2136,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "YV-library:MT3608"
+		(symbol "YV-library:PWR-000-003"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2243,7 +2243,7 @@
 					)
 				)
 			)
-			(symbol "MT3608_0_1"
+			(symbol "PWR-000-003_0_1"
 				(rectangle
 					(start -5.08 5.08)
 					(end 5.08 -5.08)
@@ -2256,7 +2256,7 @@
 					)
 				)
 			)
-			(symbol "MT3608_1_1"
+			(symbol "PWR-000-003_1_1"
 				(pin passive line
 					(at 7.62 2.54 180)
 					(length 2.54)
@@ -3693,7 +3693,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "YV-library:TPS61170"
+		(symbol "YV-library:PWR-000-004"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3785,7 +3785,7 @@
 					)
 				)
 			)
-			(symbol "TPS61170_1_1"
+			(symbol "PWR-000-004_1_1"
 				(rectangle
 					(start -6.35 6.35)
 					(end 7.62 -7.62)
@@ -3927,7 +3927,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "YV-library:TPS63700"
+		(symbol "YV-library:PWR-000-005"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -4019,7 +4019,7 @@
 					)
 				)
 			)
-			(symbol "TPS63700_1_1"
+			(symbol "PWR-000-005_1_1"
 				(rectangle
 					(start -6.35 6.35)
 					(end 11.43 -16.51)
@@ -7094,7 +7094,7 @@
 		)
 	)
 	(symbol
-		(lib_id "YV-library:CAPA20U0Z35V0-00")
+		(lib_id "YV-library:CAPA47U0Z25V0-00")
 		(at 269.24 41.91 0)
 		(unit 1)
 		(body_style 1)
@@ -7115,7 +7115,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF"
+		(property "Value" "47uF"
 			(at 273.05 42.672 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7148,7 +7148,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap Polymer Aluminum, 22uF, 35V, 820mA@100kHz, ±20% SMD,  1000hrs@125℃ , D5xL5.9mm, -55℃~+125℃"
+		(property "Description" "Cap Polymer Aluminum, 47uF, 25V, 1.7A@100kHz, ±20% SMD,  2000hrs@105℃ , D5xL5.9mm, -55℃~+125℃"
 			(at 269.24 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -7159,7 +7159,7 @@
 				)
 			)
 		)
-		(property "PartNumber" "35SVPK22M"
+		(property "PartNumber" "250AVCP470M0506"
 			(at 269.24 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -7170,7 +7170,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C454605"
+		(property "LCSC" "C54864098"
 			(at 269.24 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -7708,7 +7708,7 @@
 		)
 	)
 	(symbol
-		(lib_id "YV-library:Ferrite-BWVS00505030")
+		(lib_id "YV-library:FBD2R90Z4A00-00")
 		(at 260.35 34.29 90)
 		(unit 1)
 		(body_style 1)
@@ -8067,7 +8067,7 @@
 		)
 	)
 	(symbol
-		(lib_id "YV-library:IND10U0Z1A20-00")
+		(lib_id "YV-library:IND10U0Z1A50-00")
 		(at 210.82 119.38 180)
 		(unit 1)
 		(body_style 1)
@@ -8736,7 +8736,7 @@
 		)
 	)
 	(symbol
-		(lib_id "YV-library:Ferrite-BWVS00505030")
+		(lib_id "YV-library:FBD2R90Z4A00-00")
 		(at 149.86 99.06 90)
 		(unit 1)
 		(body_style 1)
@@ -8938,7 +8938,7 @@
 		)
 	)
 	(symbol
-		(lib_id "YV-library:TPS63700")
+		(lib_id "YV-library:PWR-000-005")
 		(at 194.31 102.87 0)
 		(unit 1)
 		(body_style 1)
@@ -9385,7 +9385,7 @@
 		)
 	)
 	(symbol
-		(lib_id "YV-library:Ferrite-BWVS00505030")
+		(lib_id "YV-library:FBD2R90Z4A00-00")
 		(at 262.89 113.03 90)
 		(unit 1)
 		(body_style 1)
@@ -9802,7 +9802,7 @@
 		)
 	)
 	(symbol
-		(lib_id "YV-library:IC-LT1963AEST-3.3")
+		(lib_id "YV-library:PWR-000-001")
 		(at 55.88 110.49 0)
 		(unit 1)
 		(body_style 1)
@@ -10475,7 +10475,7 @@
 		)
 	)
 	(symbol
-		(lib_id "YV-library:Ferrite-BWVS00505030")
+		(lib_id "YV-library:FBD2R90Z4A00-00")
 		(at 163.83 34.29 90)
 		(unit 1)
 		(body_style 1)
@@ -10883,7 +10883,7 @@
 		)
 	)
 	(symbol
-		(lib_id "YV-library:IND10U0Z1A20-00")
+		(lib_id "YV-library:IND10U0Z1A50-00")
 		(at 72.39 35.56 90)
 		(unit 1)
 		(body_style 1)
@@ -11447,7 +11447,7 @@
 		)
 	)
 	(symbol
-		(lib_id "YV-library:Diode-DK24")
+		(lib_id "YV-library:DIO-000-001")
 		(at 219.71 113.03 0)
 		(unit 1)
 		(body_style 1)
@@ -11787,7 +11787,7 @@
 		)
 	)
 	(symbol
-		(lib_id "YV-library:TPS61170")
+		(lib_id "YV-library:PWR-000-004")
 		(at 200.66 46.99 0)
 		(unit 1)
 		(body_style 1)
@@ -11903,7 +11903,7 @@
 		)
 	)
 	(symbol
-		(lib_id "YV-library:Diode-DK24")
+		(lib_id "YV-library:DIO-000-001")
 		(at 219.71 34.29 0)
 		(mirror y)
 		(unit 1)
@@ -12477,7 +12477,7 @@
 		)
 	)
 	(symbol
-		(lib_id "YV-library:CAPA20U0Z35V0-00")
+		(lib_id "YV-library:CAPA47U0Z25V0-00")
 		(at 271.78 120.65 0)
 		(mirror x)
 		(unit 1)
@@ -12499,7 +12499,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF"
+		(property "Value" "47uF"
 			(at 275.59 119.888 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12532,7 +12532,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap Polymer Aluminum, 22uF, 35V, 820mA@100kHz, ±20% SMD,  1000hrs@125℃ , D5xL5.9mm, -55℃~+125℃"
+		(property "Description" "Cap Polymer Aluminum, 47uF, 25V, 1.7A@100kHz, ±20% SMD,  2000hrs@105℃ , D5xL5.9mm, -55℃~+125℃"
 			(at 271.78 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -12543,7 +12543,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C454605"
+		(property "LCSC" "C54864098"
 			(at 271.78 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -12554,7 +12554,7 @@
 				)
 			)
 		)
-		(property "PartNumber" "35SVPK22M"
+		(property "PartNumber" "250AVCP470M0506"
 			(at 271.78 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -12566,7 +12566,7 @@
 			)
 		)
 		(property "ESR" "35 mΩ"
-			(at 279.4 122.428 0)
+			(at 279.654 122.936 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12749,7 +12749,7 @@
 		)
 	)
 	(symbol
-		(lib_id "YV-library:IND10U0Z1A20-00")
+		(lib_id "YV-library:IND10U0Z1A50-00")
 		(at 200.66 34.29 90)
 		(unit 1)
 		(body_style 1)
@@ -13758,7 +13758,7 @@
 		)
 	)
 	(symbol
-		(lib_id "YV-library:Diode-DK24")
+		(lib_id "YV-library:DIO-000-001")
 		(at 88.9 35.56 180)
 		(unit 1)
 		(body_style 1)
@@ -13892,7 +13892,7 @@
 		)
 	)
 	(symbol
-		(lib_id "YV-library:MT3608")
+		(lib_id "YV-library:PWR-000-003")
 		(at 72.39 48.26 0)
 		(unit 1)
 		(body_style 1)

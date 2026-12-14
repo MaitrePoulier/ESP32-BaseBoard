@@ -399,7 +399,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "YV-library:Conn_01x08_F_Header"
+		(symbol "YV-library:CON-000-002"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -508,7 +508,7 @@
 					)
 				)
 			)
-			(symbol "Conn_01x08_F_Header_1_1"
+			(symbol "CON-000-002_1_1"
 				(rectangle
 					(start -1.27 8.89)
 					(end 1.27 -11.43)
@@ -755,7 +755,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "YV-library:Conn_01x17_F_Header"
+		(symbol "YV-library:CON-000-004"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -864,7 +864,7 @@
 					)
 				)
 			)
-			(symbol "Conn_01x17_F_Header_1_1"
+			(symbol "CON-000-004_1_1"
 				(rectangle
 					(start -1.27 21.59)
 					(end 1.27 -21.59)
@@ -1372,7 +1372,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "YV-library:ESP32-S31-WROOM-3"
+		(symbol "YV-library:IC-000-006"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1464,7 +1464,7 @@
 					)
 				)
 			)
-			(symbol "ESP32-S31-WROOM-3_0_0"
+			(symbol "IC-000-006_0_0"
 				(pin power_in line
 					(at 31.75 -43.18 90)
 					(length 2.54)
@@ -2295,7 +2295,7 @@
 					)
 				)
 			)
-			(symbol "ESP32-S31-WROOM-3_1_0"
+			(symbol "IC-000-006_1_0"
 				(polyline
 					(pts
 						(xy -3.2552 33.5508) (xy -3.4695 33.3276) (xy -3.6715 33.095) (xy -3.861 32.8536) (xy -4.0378 32.6039)
@@ -3650,7 +3650,7 @@
 					)
 				)
 			)
-			(symbol "ESP32-S31-WROOM-3_1_1"
+			(symbol "IC-000-006_1_1"
 				(rectangle
 					(start -40.64 40.64)
 					(end 40.64 -40.64)
@@ -3835,7 +3835,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "YV-library:SW-000001"
+		(symbol "YV-library:SWT-000-001"
 			(pin_numbers
 				(hide yes)
 			)
@@ -3957,7 +3957,7 @@
 					)
 				)
 			)
-			(symbol "SW-000001_0_1"
+			(symbol "SWT-000-001_0_1"
 				(circle
 					(center -2.032 0)
 					(radius 0.508)
@@ -8410,7 +8410,7 @@
 		)
 	)
 	(symbol
-		(lib_id "YV-library:Conn_01x08_F_Header")
+		(lib_id "YV-library:CON-000-002")
 		(at 109.22 177.8 0)
 		(unit 1)
 		(body_style 1)
@@ -8531,7 +8531,7 @@
 		)
 	)
 	(symbol
-		(lib_id "YV-library:SW-000001")
+		(lib_id "YV-library:SWT-000-001")
 		(at 266.7 121.92 0)
 		(unit 1)
 		(body_style 1)
@@ -8655,7 +8655,7 @@
 		)
 	)
 	(symbol
-		(lib_id "YV-library:ESP32-S31-WROOM-3")
+		(lib_id "YV-library:IC-000-006")
 		(at 151.13 67.31 0)
 		(unit 1)
 		(body_style 1)
@@ -9150,7 +9150,7 @@
 		)
 	)
 	(symbol
-		(lib_id "YV-library:SW-000001")
+		(lib_id "YV-library:SWT-000-001")
 		(at 267.97 148.59 0)
 		(unit 1)
 		(body_style 1)
@@ -9566,7 +9566,7 @@
 		)
 	)
 	(symbol
-		(lib_id "YV-library:Conn_01x17_F_Header")
+		(lib_id "YV-library:CON-000-004")
 		(at 29.21 167.64 0)
 		(mirror y)
 		(unit 1)

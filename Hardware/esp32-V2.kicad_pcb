@@ -31945,8 +31945,8 @@
 	)
 	(table
 		(column_count 4)
-		(uuid "b29223ad-11ed-4fdc-a58c-31b390c2d7e5")
-		(layer "F.Fab")
+		(uuid "d18e11c5-74d1-46e2-8d2f-87f833a7ed87")
+		(layer "F.SilkS")
 		(border
 			(external no)
 			(header no)
@@ -31959,12 +31959,12 @@
 		(row_heights 4.405 4.204748 3.705 4.274527 4.197388 4.197388 4.205)
 		(cells
 			(table_cell "BOARD CHARACTERISTICS"
-				(start 37.75 159.5)
-				(end 157.772131 163.905)
+				(start 30.238935 161.905475)
+				(end 150.261066 166.310475)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 4 1)
-				(layer "F.Fab")
-				(uuid "4b952ec4-7262-45b0-991d-446ea81b6f4d")
+				(layer "F.SilkS")
+				(uuid "f22e4562-603a-4fca-bade-3343b149bba9")
 				(effects
 					(font
 						(size 2 2)
@@ -31974,12 +31974,12 @@
 				)
 			)
 			(table_cell ""
-				(start 77.728931 159.5)
-				(end 114.079031 163.905)
+				(start 70.217866 161.905475)
+				(end 106.567966 166.310475)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 0 1)
-				(layer "F.Fab")
-				(uuid "e05c8ce3-3622-4fb8-a653-6158e4492721")
+				(layer "F.SilkS")
+				(uuid "c90df2fa-f431-4ba3-9e4f-ea7404700440")
 				(effects
 					(font
 						(size 2 2)
@@ -31989,12 +31989,12 @@
 				)
 			)
 			(table_cell ""
-				(start 114.079031 159.5)
-				(end 142.20749 163.905)
+				(start 106.567966 161.905475)
+				(end 134.696425 166.310475)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 0 1)
-				(layer "F.Fab")
-				(uuid "81e5f518-0fc4-488a-831b-cd35d5b3fb6c")
+				(layer "F.SilkS")
+				(uuid "2e0746ff-c8b8-43dc-9be6-7c8aafea5208")
 				(effects
 					(font
 						(size 2 2)
@@ -32004,12 +32004,12 @@
 				)
 			)
 			(table_cell ""
-				(start 142.20749 159.5)
-				(end 157.772131 163.905)
+				(start 134.696425 161.905475)
+				(end 150.261066 166.310475)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 0 1)
-				(layer "F.Fab")
-				(uuid "3d179bda-365e-4671-8a1f-a00f32ad6280")
+				(layer "F.SilkS")
+				(uuid "bd9195ce-de04-433d-9039-ddb92442bdb8")
 				(effects
 					(font
 						(size 2 2)
@@ -32019,12 +32019,12 @@
 				)
 			)
 			(table_cell "Copper layer count: "
-				(start 37.75 163.905)
-				(end 77.728931 168.109748)
+				(start 30.238935 166.310475)
+				(end 70.217866 170.515223)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
-				(layer "F.Fab")
-				(uuid "7df74d9e-1f27-4333-a53a-52b47a0f2877")
+				(layer "F.SilkS")
+				(uuid "eb9660ae-e3b1-4130-8753-b0653db196e0")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -32034,12 +32034,12 @@
 				)
 			)
 			(table_cell "4"
-				(start 77.728931 163.905)
-				(end 114.079031 168.109748)
+				(start 70.217866 166.310475)
+				(end 106.567966 170.515223)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
-				(layer "F.Fab")
-				(uuid "e8b631ba-8db2-46d0-91c3-a5e4bfb7e99a")
+				(layer "F.SilkS")
+				(uuid "dc392a4b-5982-4226-b358-0ff7e98c62ea")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -32049,12 +32049,12 @@
 				)
 			)
 			(table_cell "Board thickness: "
-				(start 114.079031 163.905)
-				(end 142.20749 168.109748)
+				(start 106.567966 166.310475)
+				(end 134.696425 170.515223)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
-				(layer "F.Fab")
-				(uuid "9a1acfc7-9a57-42d7-ab77-9cc4dde9bca0")
+				(layer "F.SilkS")
+				(uuid "d455b84a-f4b5-49e9-a6c8-2e372dcab770")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -32064,12 +32064,12 @@
 				)
 			)
 			(table_cell "1.6000 mm"
-				(start 142.20749 163.905)
-				(end 157.772131 168.109748)
+				(start 134.696425 166.310475)
+				(end 150.261066 170.515223)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
-				(layer "F.Fab")
-				(uuid "60224c2c-2d9e-4774-982a-124d1b5646a3")
+				(layer "F.SilkS")
+				(uuid "a44b0539-4ab1-40c0-b541-e747433cf1b1")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -32079,12 +32079,12 @@
 				)
 			)
 			(table_cell "Board overall dimensions: "
-				(start 37.75 168.109748)
-				(end 77.728931 171.814748)
+				(start 30.238935 170.515223)
+				(end 70.217866 174.220223)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
-				(layer "F.Fab")
-				(uuid "2d2d29bd-9e61-4621-a857-944385165ee8")
+				(layer "F.SilkS")
+				(uuid "a9d6c4f9-6af4-4ed9-bdfa-434cfbce039c")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -32094,12 +32094,12 @@
 				)
 			)
 			(table_cell "103.6500 mm x 68.0000 mm"
-				(start 77.728931 168.109748)
-				(end 114.079031 171.814748)
+				(start 70.217866 170.515223)
+				(end 106.567966 174.220223)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
-				(layer "F.Fab")
-				(uuid "6cb4e91e-9488-43c3-93e4-a5fd562e3bc9")
+				(layer "F.SilkS")
+				(uuid "20be540d-2bad-4275-9a19-3c35618463ad")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -32109,12 +32109,12 @@
 				)
 			)
 			(table_cell ""
-				(start 114.079031 168.109748)
-				(end 142.20749 171.814748)
+				(start 106.567966 170.515223)
+				(end 134.696425 174.220223)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
-				(layer "F.Fab")
-				(uuid "326f4997-ab83-4680-914e-0d4eca6128fb")
+				(layer "F.SilkS")
+				(uuid "664f2b90-03fa-45ec-a6e0-faf4b10e9b7a")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -32124,12 +32124,12 @@
 				)
 			)
 			(table_cell ""
-				(start 142.20749 168.109748)
-				(end 157.772131 171.814748)
+				(start 134.696425 170.515223)
+				(end 150.261066 174.220223)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
-				(layer "F.Fab")
-				(uuid "8e245910-6bf5-4181-925e-592573105403")
+				(layer "F.SilkS")
+				(uuid "df3bd9ab-c652-476a-9002-dcfeccac8095")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -32139,12 +32139,12 @@
 				)
 			)
 			(table_cell "Min track/spacing: "
-				(start 37.75 171.814748)
-				(end 77.728931 176.089275)
+				(start 30.238935 174.220223)
+				(end 70.217866 178.49475)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
-				(layer "F.Fab")
-				(uuid "f2751f5e-2852-47f6-b96a-54037ad1e8e8")
+				(layer "F.SilkS")
+				(uuid "ed45c635-b32c-47ba-a9ab-8e2fb241975e")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -32154,12 +32154,12 @@
 				)
 			)
 			(table_cell "0.1600 mm / 0.1500 mm"
-				(start 77.728931 171.814748)
-				(end 114.079031 176.089275)
+				(start 70.217866 174.220223)
+				(end 106.567966 178.49475)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
-				(layer "F.Fab")
-				(uuid "9b90bb6c-eeef-4a93-ba2e-c611f80c3916")
+				(layer "F.SilkS")
+				(uuid "d76ca46a-a457-4ba4-9615-8bd6d47de8be")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -32169,12 +32169,12 @@
 				)
 			)
 			(table_cell "Min hole diameter: "
-				(start 114.079031 171.814748)
-				(end 142.20749 176.089275)
+				(start 106.567966 174.220223)
+				(end 134.696425 178.49475)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
-				(layer "F.Fab")
-				(uuid "b2b45923-ae66-46ce-87c1-fbcf49bf2895")
+				(layer "F.SilkS")
+				(uuid "8d84c8ce-3119-4ec3-94ce-12322bf29faa")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -32184,12 +32184,12 @@
 				)
 			)
 			(table_cell "0.3000 mm"
-				(start 142.20749 171.814748)
-				(end 157.772131 176.089275)
+				(start 134.696425 174.220223)
+				(end 150.261066 178.49475)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
-				(layer "F.Fab")
-				(uuid "116d6bee-c014-449e-951e-9541dba229ae")
+				(layer "F.SilkS")
+				(uuid "d2b655ee-2372-4bb4-8edd-bba6e90b0736")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -32199,12 +32199,12 @@
 				)
 			)
 			(table_cell "Copper finish: "
-				(start 37.75 176.089275)
-				(end 77.728931 180.286663)
+				(start 30.238935 178.49475)
+				(end 70.217866 182.692138)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
-				(layer "F.Fab")
-				(uuid "9b556d91-492e-4e24-b5c9-cc688a5f8719")
+				(layer "F.SilkS")
+				(uuid "62f5b4d7-af92-4f58-851d-05bee07ecd3a")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -32214,12 +32214,12 @@
 				)
 			)
 			(table_cell "HAL SnPb"
-				(start 77.728931 176.089275)
-				(end 114.079031 180.286663)
+				(start 70.217866 178.49475)
+				(end 106.567966 182.692138)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
-				(layer "F.Fab")
-				(uuid "e26a68a7-5e50-4025-888b-e9bb679fbf44")
+				(layer "F.SilkS")
+				(uuid "b5cc799f-6ff8-4e15-9518-7f2f4fa290b5")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -32229,12 +32229,12 @@
 				)
 			)
 			(table_cell "Impedance control: "
-				(start 114.079031 176.089275)
-				(end 142.20749 180.286663)
+				(start 106.567966 178.49475)
+				(end 134.696425 182.692138)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
-				(layer "F.Fab")
-				(uuid "51d5c643-4db9-4e06-a618-88728fe3a09f")
+				(layer "F.SilkS")
+				(uuid "6045f810-7e79-42d2-ba74-8f5dfbaef8ea")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -32244,12 +32244,12 @@
 				)
 			)
 			(table_cell "No"
-				(start 142.20749 176.089275)
-				(end 157.772131 180.286663)
+				(start 134.696425 178.49475)
+				(end 150.261066 182.692138)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
-				(layer "F.Fab")
-				(uuid "0672262c-81be-4530-b45e-b2552b03eb38")
+				(layer "F.SilkS")
+				(uuid "e9f4f452-144f-4357-aeb6-d0503e6f25ea")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -32259,12 +32259,12 @@
 				)
 			)
 			(table_cell "Castellated pads: "
-				(start 37.75 180.286663)
-				(end 77.728931 184.484051)
+				(start 30.238935 182.692138)
+				(end 70.217866 186.889526)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
-				(layer "F.Fab")
-				(uuid "1803d6da-b663-41c6-93ee-6c837fa04145")
+				(layer "F.SilkS")
+				(uuid "2ed61406-deb5-4c40-83c1-75f6ecb7eca3")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -32274,12 +32274,12 @@
 				)
 			)
 			(table_cell "No"
-				(start 77.728931 180.286663)
-				(end 114.079031 184.484051)
+				(start 70.217866 182.692138)
+				(end 106.567966 186.889526)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
-				(layer "F.Fab")
-				(uuid "cf396515-7284-4167-90b8-eca3adb3b8cb")
+				(layer "F.SilkS")
+				(uuid "2e5e8e19-d73e-4755-8995-60799317b052")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -32289,12 +32289,12 @@
 				)
 			)
 			(table_cell "Press-fit pads: "
-				(start 114.079031 180.286663)
-				(end 142.20749 184.484051)
+				(start 106.567966 182.692138)
+				(end 134.696425 186.889526)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
-				(layer "F.Fab")
-				(uuid "58862c89-54a7-4d70-bd77-69c18170c7bc")
+				(layer "F.SilkS")
+				(uuid "8da5f39e-9be7-4b2e-9081-b3ccb3bb52d1")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -32304,12 +32304,12 @@
 				)
 			)
 			(table_cell "No"
-				(start 142.20749 180.286663)
-				(end 157.772131 184.484051)
+				(start 134.696425 182.692138)
+				(end 150.261066 186.889526)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
-				(layer "F.Fab")
-				(uuid "fb15b1d5-22e0-4553-87dc-2fb9acab1c58")
+				(layer "F.SilkS")
+				(uuid "edab042b-5933-4096-b1e6-47614cdf00e9")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -32319,12 +32319,12 @@
 				)
 			)
 			(table_cell "Plated board edge: "
-				(start 37.75 184.484051)
-				(end 77.728931 188.689051)
+				(start 30.238935 186.889526)
+				(end 70.217866 191.094526)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
-				(layer "F.Fab")
-				(uuid "5734f2af-121b-45d8-b205-29f0e58d96dd")
+				(layer "F.SilkS")
+				(uuid "113bc7ec-ec83-46fc-9e09-438479c0fddb")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -32334,12 +32334,12 @@
 				)
 			)
 			(table_cell "No"
-				(start 77.728931 184.484051)
-				(end 114.079031 188.689051)
+				(start 70.217866 186.889526)
+				(end 106.567966 191.094526)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
-				(layer "F.Fab")
-				(uuid "1dd65105-a8bd-433a-8789-619ea0944372")
+				(layer "F.SilkS")
+				(uuid "c3812221-f286-4a9d-9d0f-271fead32249")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -32349,12 +32349,12 @@
 				)
 			)
 			(table_cell "Edge card connectors: "
-				(start 114.079031 184.484051)
-				(end 142.20749 188.689051)
+				(start 106.567966 186.889526)
+				(end 134.696425 191.094526)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
-				(layer "F.Fab")
-				(uuid "2d26670e-addf-43a4-b57f-d6afbe2ee13e")
+				(layer "F.SilkS")
+				(uuid "8efd9346-c6d1-4f8e-8d0f-1b8a584a52f6")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -32364,12 +32364,12 @@
 				)
 			)
 			(table_cell "No"
-				(start 142.20749 184.484051)
-				(end 157.772131 188.689051)
+				(start 134.696425 186.889526)
+				(end 150.261066 191.094526)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
-				(layer "F.Fab")
-				(uuid "30f4b53d-d2fe-4413-806a-0c2612bc44ba")
+				(layer "F.SilkS")
+				(uuid "44ff425d-dccd-4122-8f67-728096c2f07b")
 				(effects
 					(font
 						(size 1.5 1.5)
