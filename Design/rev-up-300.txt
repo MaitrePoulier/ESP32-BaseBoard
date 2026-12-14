@@ -1,0 +1,66 @@
+REV-UP - À FAIRE SI UNE NOUVELLE RÉVISION DES PCB EST LANCÉE - 2026-12-13
+
+Aucune révision n'est prévue. Ce document garde ce qu'il faudrait changer si jamais une nouvelle
+version de la mezzanine ESP32-Mezz-Jauges ou de la BaseBoard ESP32-S31 était fabriquée.
+La BaseBoard a aussi son propre fichier : C:\Projects\ESP32-BaseBoard\Rev-UP.txt (repris ici).
+
+Légende de l'effort : [PCB] routage seulement, [PCB+FW] routage et firmware.
+
+
+========================================================================================
+BASEBOARD (ESP32-S31)
+========================================================================================
+
+3. Lire la carte µSD comme une clé USB (sans la retirer)                          [PCB+FW]
+   Aujourd'hui : le connecteur USB-C va aux GPIO33/34 (port USB série et JTAG : console et
+   programmation). Le port USB OTG du S31, qui permettrait le mode « clé USB » (MSC), a ses
+   propres broches USB_DP/USB_DM (40/41 du module) et elles ne vont qu'aux points de test
+   TP1/TP2. L'OTG du S31 ne peut pas utiliser les GPIO33/34 (pas de PHY pleine vitesse
+   pour l'OTG d'après ESP-IDF).
+   À faire : ajouter un 2e connecteur USB-C, réservé à la clé USB. Le connecteur actuel
+   garde la console et la programmation (GPIO33/34), rien ne change de ce côté.
+     - Broches du module ESP32-S31-WROOM-3 (U3) à utiliser : 40 = USB_DP et 41 = USB_DM
+       (port USB OTG haute vitesse, PHY UTMI). Aujourd'hui elles vont aux points de test
+       TP1 (USB_DP) et TP2 (USB_DM) : les relier aux broches D+/D- du nouveau connecteur
+       (A6/B6 = D+, A7/B7 = D-, les deux côtés reliés pour que le câble se branche dans les
+       deux sens).
+     - CC1 et CC2 du nouveau connecteur : une résistance de 5.1 kΩ vers la masse sur chacune
+       (la carte se présente comme un périphérique USB).
+     - Protection ESD sur D+/D- (diodes basse capacité, compatibles USB 2.0 haute vitesse).
+     - Routage en paire différentielle de 90 ohms (480 Mbit/s), la plus courte possible.
+     - VBUS du 2e connecteur : à décider (alimenter et charger la carte comme le premier, ou
+       seulement le détecter sur un GPIO pour savoir qu'un PC est branché).
+   Les broches viennent du symbole KiCad de la BaseBoard. Les composants à ajouter
+   éventuellement autour du PHY haute vitesse (résistance de référence, etc.) ne sont pas
+   vérifiés : lire la datasheet du module et le guide de conception matérielle d'Espressif
+   pour le S31 avant de router.
+   Pendant que le PC voit la carte, l'ESP32 ne peut pas y écrire : pas d'enregistrement en
+   même temps.
+
+4. Horloge sauvegardée par pile (RTC)                                              [PCB+FW]
+   Aujourd'hui : l'heure vient du WiFi au démarrage ; sans WiFi, les fichiers sont datés de
+   1970. Ajouter une RTC (I2C, sur le bus du tactile et du MAX17055) avec une pile bouton.
+
+5. Ligne de détection de carte µSD (card detect)                                   [PCB+FW]
+   Aujourd'hui : le firmware ne voit le retrait de la carte qu'à la première écriture qui
+   échoue. Une ligne de détection permettrait de réagir tout de suite.
+
+7. Puce ESP32-S31 de révision 3.0 ou plus                                              [—]
+   Aujourd'hui (révision < 3.0) : le dernier bit lu sur MISO est faux sur U7 et U8 (voir
+   CLAUDE.md). D'après les notes du projet, le défaut ne touche que les révisions < 3.0 ;
+   à confirmer avec l'errata d'Espressif avant de commander.
+
+8. Géré l'alimentation via le ESP32 et le RTC et non par l'interrupteur.
+      Cœur LP (Low Power)
+
+9. Gérer l'alimentation du back light de manière à supporter un PWM -o> LEDC du S31
+
+========================================================================================
+AVANT DE COMMANDER (FABRICATION JLCPCB)
+========================================================================================
+
+10. Reconstruire la base de données JLCPCB (project.db) à partir des empreintes
+   La base avait associé de mauvaises pièces : 3 kΩ (C2909355) au lieu de 100 kΩ (R7, R13,
+   R20-R23, R25-R28) et 470 nF (C20069813) au lieu de 10 µF (C1, C6, C7, C11-C14, C28,
+   C29). Les champs LCSC des empreintes étaient bons. Par exemple, renommer project.db pour
+   que le plugin la recrée, puis vérifier la BOM avant de commander.

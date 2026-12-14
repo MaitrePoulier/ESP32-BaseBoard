@@ -1,2 +1,5 @@
 fp-info-cache
-*backups/*
+# Sauvegardes automatiques KiCad
+**/*-backups/
+# Fichiers de verrou KiCad
+*.lck
