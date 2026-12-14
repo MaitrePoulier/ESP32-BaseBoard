@@ -420,7 +420,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "Conn_01x08_F_Header"
+			(property "Value" "PM254-1-08-Z-8.5"
 				(at 2.54 -2.5399 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3858,7 +3858,7 @@
 					)
 				)
 			)
-			(property "Value" "SW-000001"
+			(property "Value" "B3F-3105"
 				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3869,7 +3869,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Button_Switch_THT:SW_SPST_Omron_B3F-315x_Angled"
+			(property "Footprint" "YV:SW_Omron_B3F-3105_Angled"
 				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8562,7 +8562,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_SPST_Omron_B3F-315x_Angled"
+		(property "Footprint" "YV:SW_Omron_B3F-3105_Angled"
 			(at 266.7 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -9181,7 +9181,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_SPST_Omron_B3F-315x_Angled"
+		(property "Footprint" "YV:SW_Omron_B3F-3105_Angled"
 			(at 267.97 143.51 0)
 			(hide yes)
 			(show_name no)

@@ -1418,7 +1418,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_DFN1006-2L"
+	(footprint "YV:D_DFN1006-2L"
 		(layer "F.Cu")
 		(uuid "0c061845-0a6a-46b5-8f0e-2febeec5d9e7")
 		(at 194.25 60.25 90)
@@ -1829,7 +1829,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_DFN1006-2L"
+	(footprint "YV:D_DFN1006-2L"
 		(layer "F.Cu")
 		(uuid "17e837e8-e509-4e9b-85c0-090be814e65a")
 		(at 197.25 63.5 -90)
@@ -3946,7 +3946,7 @@
 			)
 		)
 	)
-	(footprint "Inductor_SMD:L_Coilcraft_XAL5030-XXX"
+	(footprint "YV:L_Coilcraft_XFL5030"
 		(layer "F.Cu")
 		(uuid "3479f1aa-9a0f-463a-96ae-e06035199fe5")
 		(at 160.8085 78.455 90)
@@ -4180,7 +4180,7 @@
 			)
 		)
 	)
-	(footprint "Button_Switch_THT:SW_SPST_Omron_B3F-315x_Angled"
+	(footprint "YV:SW_Omron_B3F-3105_Angled"
 		(layer "F.Cu")
 		(uuid "354bea2b-5549-4606-8db4-ee7e894a05fd")
 		(at 166.250001 115.425 180)
@@ -6749,7 +6749,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_DFN1006-2L"
+	(footprint "YV:D_DFN1006-2L"
 		(layer "F.Cu")
 		(uuid "577f57a1-997f-4ad6-bc5f-9f038740a76d")
 		(at 194.25 56.75 -90)
@@ -8698,7 +8698,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_DFN1006-2L"
+	(footprint "YV:D_DFN1006-2L"
 		(layer "F.Cu")
 		(uuid "65c09870-9dd6-45a9-acd1-fa215c249ba4")
 		(at 194.25 58.25 -90)
@@ -8885,7 +8885,7 @@
 			)
 		)
 	)
-	(footprint "Inductor_SMD:L_Chilisin_BWVS00505030"
+	(footprint "YV:L_Murata_NFZ5BBW"
 		(layer "F.Cu")
 		(uuid "667d771b-036f-44b1-8a35-29e262eacd31")
 		(at 175.027 63.067 90)
@@ -11025,7 +11025,7 @@
 			)
 		)
 	)
-	(footprint "Inductor_SMD:L_Chilisin_BWVS00505030"
+	(footprint "YV:L_Murata_NFZ5BBW"
 		(layer "F.Cu")
 		(uuid "795bf956-3986-46be-90da-d295704a5bc7")
 		(at 171.725 73.843 90)
@@ -13213,7 +13213,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_DFN1006-2L"
+	(footprint "YV:D_DFN1006-2L"
 		(layer "F.Cu")
 		(uuid "84ab7afd-f06a-4d7c-a1d0-cf853c48a1da")
 		(at 196.25 62.15 90)
@@ -14026,7 +14026,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_DFN1006-2L"
+	(footprint "YV:D_DFN1006-2L"
 		(layer "F.Cu")
 		(uuid "87b39f6a-b3f5-4ab5-8534-f84c7eed1724")
 		(at 197 61)
@@ -17835,7 +17835,7 @@
 			)
 		)
 	)
-	(footprint "Inductor_SMD:L_Chilisin_BWVS00505030"
+	(footprint "YV:L_Ceaiya_CR5020"
 		(layer "F.Cu")
 		(uuid "a9016a21-bb8e-40a5-bc25-3aaf84a46678")
 		(at 165.986 69 90)
@@ -18172,7 +18172,7 @@
 			)
 		)
 	)
-	(footprint "Inductor_SMD:L_Chilisin_BWVS00505030"
+	(footprint "YV:L_Murata_NFZ5BBW"
 		(layer "F.Cu")
 		(uuid "aa054891-92af-4261-96e0-9fa712cbd1b2")
 		(at 165.04 95.68)
@@ -20616,7 +20616,7 @@
 			)
 		)
 	)
-	(footprint "Inductor_SMD:L_Chilisin_BWVS00505030"
+	(footprint "YV:L_Ceaiya_CR5020"
 		(layer "F.Cu")
 		(uuid "b6ac5c63-37fb-4bb5-b29c-88cf4e1bc236")
 		(at 172.406 100.05)
@@ -21592,7 +21592,7 @@
 			)
 		)
 	)
-	(footprint "Button_Switch_THT:SW_SPST_Omron_B3F-315x_Angled"
+	(footprint "YV:SW_Omron_B3F-3105_Angled"
 		(layer "F.Cu")
 		(uuid "bdf19ee7-4645-4199-bcf2-9e3b70ff7ac4")
 		(at 179.750001 115.425 180)
@@ -23020,7 +23020,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_JLCPCB:D_DFN1006-2L"
+	(footprint "YV:D_DFN1006-2L"
 		(layer "F.Cu")
 		(uuid "c2bb1eff-dea7-4987-8fb6-ac31773a1a09")
 		(at 205.5 112.25 90)
@@ -23532,7 +23532,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_DFN1006-2L"
+	(footprint "YV:D_DFN1006-2L"
 		(layer "F.Cu")
 		(uuid "cb816f07-e572-4dff-ab60-688430cf4d6b")
 		(at 197.25 65.5 90)
@@ -27210,7 +27210,7 @@
 			)
 		)
 	)
-	(footprint "Inductor_SMD:L_Chilisin_BWVS00505030"
+	(footprint "YV:L_Ceaiya_CR5020"
 		(layer "F.Cu")
 		(uuid "e78d7fc3-7c22-41db-8779-ebee360bd817")
 		(at 155.45 102.75)
@@ -27720,7 +27720,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_DFN1006-2L"
+	(footprint "YV:D_DFN1006-2L"
 		(layer "F.Cu")
 		(uuid "f206de6e-fb9d-4934-8384-4202110b2017")
 		(at 205.5 110.5 -90)
@@ -28647,7 +28647,7 @@
 			)
 		)
 	)
-	(footprint "Inductor_SMD:L_Chilisin_BWVS00505030"
+	(footprint "YV:L_Murata_NFZ5BBW"
 		(layer "F.Cu")
 		(uuid "fc6bd225-a236-430d-a8d2-8f4dbe4817c0")
 		(at 181.042 98.982 -90)
@@ -30308,7 +30308,7 @@
 			)
 		)
 	)
-	(footprint "YV:ER-CON06HT-1"
+	(footprint "YV:FPC_Kinghelm_KH-FG0.5-H2.0-6P"
 		(locked yes)
 		(layer "B.Cu")
 		(uuid "71603d3c-ac36-44de-9380-6e68545e1a04")
