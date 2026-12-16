@@ -1908,7 +1908,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS, 0.65pF, 3.3V, 500nA, 50W@8/20us, 6.2V, 7A@8/20us, Bidirectional"
+		(property "Description" "PTR, TVS, Bidirectional, DFN1006-2L, 3.3V, 6.2V, 7A@8/20us, 50W@8/20us, 0.65pF, 500nA"
 			(at 115.57 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -2103,7 +2103,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS, 0.65pF, 3.3V, 500nA, 50W@8/20us, 6.2V, 7A@8/20us, Bidirectional"
+		(property "Description" "PTR, TVS, Bidirectional, DFN1006-2L, 3.3V, 6.2V, 7A@8/20us, 50W@8/20us, 0.65pF, 500nA"
 			(at 119.38 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -2298,7 +2298,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS, 0.65pF, 3.3V, 500nA, 50W@8/20us, 6.2V, 7A@8/20us, Bidirectional"
+		(property "Description" "PTR, TVS, Bidirectional, DFN1006-2L, 3.3V, 6.2V, 7A@8/20us, 50W@8/20us, 0.65pF, 500nA"
 			(at 111.76 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -2413,7 +2413,7 @@
 				)
 			)
 		)
-		(property "Description" "Connector, Micro SD Card Socket with one card detection pin"
+		(property "Description" "CON, Micro SD Card Socket, Card Detect"
 			(at 158.75 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -2551,7 +2551,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS, 0.65pF, 3.3V, 500nA, 50W@8/20us, 6.2V, 7A@8/20us, Bidirectional"
+		(property "Description" "PTR, TVS, Bidirectional, DFN1006-2L, 3.3V, 6.2V, 7A@8/20us, 50W@8/20us, 0.65pF, 500nA"
 			(at 104.14 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -2824,7 +2824,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS, 0.65pF, 3.3V, 500nA, 50W@8/20us, 6.2V, 7A@8/20us, Bidirectional"
+		(property "Description" "PTR, TVS, Bidirectional, DFN1006-2L, 3.3V, 6.2V, 7A@8/20us, 50W@8/20us, 0.65pF, 500nA"
 			(at 107.95 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -2916,7 +2916,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 			(at 129.2352 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -2927,7 +2927,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/65bc266350d348ca20afaa6e412e395a.pdf?productCode=C15525"
 			(at 128.27 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -2938,7 +2938,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap X5R, 10uF, 6.3V, ±20%, 0402"
+		(property "Description" "CAP, 10uF, 0402, X5R, 6.3V, ±20%"
 			(at 128.27 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -3122,7 +3122,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS, 0.65pF, 3.3V, 500nA, 50W@8/20us, 6.2V, 7A@8/20us, Bidirectional"
+		(property "Description" "PTR, TVS, Bidirectional, DFN1006-2L, 3.3V, 6.2V, 7A@8/20us, 50W@8/20us, 0.65pF, 500nA"
 			(at 123.19 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -3237,7 +3237,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS, 0.65pF, 3.3V, 500nA, 50W@8/20us, 6.2V, 7A@8/20us, Bidirectional"
+		(property "Description" "PTR, TVS, Bidirectional, DFN1006-2L, 3.3V, 6.2V, 7A@8/20us, 50W@8/20us, 0.65pF, 500nA"
 			(at 100.33 123.19 0)
 			(hide yes)
 			(show_name no)

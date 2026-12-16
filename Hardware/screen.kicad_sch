@@ -6713,7 +6713,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0763bb119841b25d5d2c73761c2e2ac3.pdf?productCode=C19273943"
 			(at 222.25 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -6724,7 +6724,7 @@
 				)
 			)
 		)
-		(property "Description" "Connector Zif, pitch 0.5mm, height 2mm, 50 Pos, Double-Sided Contacts, Top and Bottom Entry Flip-Top Gold Surface Mount, Right Angle, Surface Mount , -25℃~+85℃"
+		(property "Description" "CON, FPC/ZIF, 50POS, 0.5mm, Height 2mm, Double-Sided Contacts, Top and Bottom Entry, Flip-Top, Gold, SMD, Right Angle, -25℃~+85℃"
 			(at 222.25 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -6961,7 +6961,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25741"
 			(at 163.83 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -6972,7 +6972,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 100kΩ, 50V, 62.5mW, Thick Film, ±1%, ±100ppm/℃, 0402,  -55℃~+155℃"
+		(property "Description" "RES, 100kΩ, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 163.83 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -7144,7 +7144,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/e31af0369a189bf311ba6e26833025a1.pdf?productCode=C709363"
 			(at 90.17 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7155,7 +7155,7 @@
 				)
 			)
 		)
-		(property "Description" "Connector, Zif, 6 Pins, 0.5mm Pitch, Bottom Contact, -25℃~+85℃"
+		(property "Description" "CON, FPC/ZIF, 6POS, 0.5mm, Height 2mm, Bottom Contact, -25℃~+85℃"
 			(at 90.17 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7260,7 +7260,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25741"
 			(at 151.13 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -7271,7 +7271,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 100kΩ, 50V, 62.5mW, Thick Film, ±1%, ±100ppm/℃, 0402,  -55℃~+155℃"
+		(property "Description" "RES, 100kΩ, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 151.13 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -7596,7 +7596,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25741"
 			(at 163.83 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -7607,7 +7607,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 100kΩ, 50V, 62.5mW, Thick Film, ±1%, ±100ppm/℃, 0402,  -55℃~+155℃"
+		(property "Description" "RES, 100kΩ, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 163.83 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -7697,7 +7697,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25741"
 			(at 157.48 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -7708,7 +7708,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 100kΩ, 50V, 62.5mW, Thick Film, ±1%, ±100ppm/℃, 0402,  -55℃~+155℃"
+		(property "Description" "RES, 100kΩ, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 157.48 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -7798,7 +7798,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25741"
 			(at 157.48 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -7809,7 +7809,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 100kΩ, 50V, 62.5mW, Thick Film, ±1%, ±100ppm/℃, 0402,  -55℃~+155℃"
+		(property "Description" "RES, 100kΩ, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 157.48 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -7899,7 +7899,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25741"
 			(at 151.13 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -7910,7 +7910,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 100kΩ, 50V, 62.5mW, Thick Film, ±1%, ±100ppm/℃, 0402,  -55℃~+155℃"
+		(property "Description" "RES, 100kΩ, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 151.13 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -8078,7 +8078,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25741"
 			(at 144.78 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -8089,7 +8089,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 100kΩ, 50V, 62.5mW, Thick Film, ±1%, ±100ppm/℃, 0402,  -55℃~+155℃"
+		(property "Description" "RES, 100kΩ, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 144.78 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -8257,7 +8257,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25741"
 			(at 144.78 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -8268,7 +8268,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 100kΩ, 50V, 62.5mW, Thick Film, ±1%, ±100ppm/℃, 0402,  -55℃~+155℃"
+		(property "Description" "RES, 100kΩ, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 144.78 143.51 0)
 			(hide yes)
 			(show_name no)

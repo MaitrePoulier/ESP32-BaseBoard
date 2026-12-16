@@ -7916,7 +7916,7 @@
 				)
 			)
 		)
-		(property "Value" "Diode-PDS760"
+		(property "Value" "PDS760"
 			(at 138.43 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -7949,7 +7949,7 @@
 				)
 			)
 		)
-		(property "Description" "Diode Schottky ,60V, 10A, 0.48Vf,  TO-277B"
+		(property "Description" "DIO, Schottky, TO-277B, 10A, 60V, Vf 0.48V"
 			(at 138.43 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -8135,7 +8135,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS, 0.65pF, 3.3V, 500nA, 50W@8/20us, 6.2V, 7A@8/20us, Bidirectional"
+		(property "Description" "PTR, TVS, Bidirectional, DFN1006-2L, 3.3V, 6.2V, 7A@8/20us, 50W@8/20us, 0.65pF, 500nA"
 			(at 63.5 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -8236,7 +8236,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/10b101aabc31b8d52f24ab595abb1b9f.pdf?productCode=C2909362"
 			(at 72.39 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -8247,7 +8247,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 47Ω, 50V, 62.5mW, Thick Film, ±1%, ±100ppm/℃, 0402, -55℃~+155℃"
+		(property "Description" "RES, 47Ω, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 72.39 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -8316,7 +8316,7 @@
 				)
 			)
 		)
-		(property "Value" "USB_C_Receptacle-16p"
+		(property "Value" "USB4105-GF-A-060"
 			(at 55.88 66.802 0)
 			(hide yes)
 			(show_name no)
@@ -8349,7 +8349,7 @@
 				)
 			)
 		)
-		(property "Description" "Connector, USB Type-C Female,  USB 2.0-only, 16P Type-C"
+		(property "Description" "CON, USB Type-C Receptacle, USB 2.0 only, 16P"
 			(at 36.83 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -8747,7 +8747,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25741"
 			(at 181.61 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -8758,7 +8758,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 100kΩ, 50V, 62.5mW, Thick Film, ±1%, ±100ppm/℃, 0402,  -55℃~+155℃"
+		(property "Description" "RES, 100kΩ, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 181.61 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -8862,7 +8862,7 @@
 				)
 			)
 		)
-		(property "Description" "TVS, 0.65pF, 3.3V, 500nA, 50W@8/20us, 6.2V, 7A@8/20us, Bidirectional"
+		(property "Description" "PTR, TVS, Bidirectional, DFN1006-2L, 3.3V, 6.2V, 7A@8/20us, 50W@8/20us, 0.65pF, 500nA"
 			(at 59.69 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -8964,7 +8964,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25905"
 			(at 66.04 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -8975,7 +8975,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 5.1kΩ, 50V, 62.5mW, Thick Film, ±100ppm/℃, ±5%, 0402, -55℃~+155℃"
+		(property "Description" "RES, 5.1kΩ, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 66.04 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -8986,7 +8986,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5356293"
+		(property "LCSC" "C25905"
 			(at 66.04 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -8997,7 +8997,7 @@
 				)
 			)
 		)
-		(property "PartNumber" "SC0402J5101F2ANRH"
+		(property "PartNumber" "0402WGF5101TCE"
 			(at 66.04 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -9155,7 +9155,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor, 1uH, Irms 13A, Isat 6.2A, 4.2mΩ, ±20%, SMD, 5.5x5.3mm"
+		(property "Description" "IND, Power, 1uH, 5.5x5.3mm, 4.2mΩ, Irms 13A, Isat 6.2A, ±20%"
 			(at 200.66 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -9361,7 +9361,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/36b03a9f63f264722f706092a95737e1.pdf?productCode=C508208"
 			(at 151.13 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -9373,7 +9373,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "MOSFET, P-MOS, -30V Vds, -13A Id, 11mΩ @ -10V Vgs, 2.5W, SO-8, -55℃~+150℃"
+		(property "Description" "XTR, P-MOS, SO-8, -30V, -13A, 11mΩ@-10V, 2.5W, -55℃~+150℃"
 			(at 146.05 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -9561,7 +9561,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x01_Socket"
+		(property "Value" "54"
 			(at 26.6699 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -9595,7 +9595,7 @@
 				)
 			)
 		)
-		(property "Description" "Connector, 18650 battery, single row, 01x01"
+		(property "Description" "CON, Battery Clip, 18650, D16-19mm, 1POS"
 			(at 25.4 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -9662,7 +9662,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SW_Push_DPDT"
+		(property "Value" "JS202011AQN"
 			(at 186.69 90.1699 90)
 			(hide yes)
 			(show_name no)
@@ -9685,7 +9685,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/facc684708fd3febef29363c3f43748d.pdf?productCode=C221662"
 			(at 181.61 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -9696,7 +9696,7 @@
 				)
 			)
 		)
-		(property "Description" "Switch,  300mA, 5000 cycles, 6V, DPDT,  Slide Switches, -40℃~+85℃"
+		(property "Description" "SWT, Slide Switch, DPDT, Right Angle, 6V, 300mA, 5000 cycles, -40℃~+85℃"
 			(at 176.53 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -9822,7 +9822,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/69a0b13bb60468952b1278d7d34ac836.pdf?productCode=C471404"
 			(at 54.61 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -9833,7 +9833,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap X7R, 470nF, 16V, ±10%, 0402"
+		(property "Description" "CAP, 470nF, 0402, X7R, 16V, ±10%"
 			(at 54.61 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -10158,7 +10158,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25741"
 			(at 222.25 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -10169,7 +10169,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 100kΩ, 50V, 62.5mW, Thick Film, ±1%, ±100ppm/℃, 0402,  -55℃~+155℃"
+		(property "Description" "RES, 100kΩ, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 222.25 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -10337,7 +10337,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25741"
 			(at 129.54 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -10348,7 +10348,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 100kΩ, 50V, 62.5mW, Thick Film, ±1%, ±100ppm/℃, 0402,  -55℃~+155℃"
+		(property "Description" "RES, 100kΩ, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 129.54 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -10429,7 +10429,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_1812_4532Metric_Pad1.30x3.40mm_HandSolder"
+		(property "Footprint" "YV:Fuse_1812_4532Metric_Pad1.30x3.40mm_HandSolder"
 			(at 58.42 33.528 90)
 			(hide yes)
 			(show_name no)
@@ -10451,7 +10451,7 @@
 				)
 			)
 		)
-		(property "Description" "Fuse Resettable, 3A I Hold, 6A I Trip, 10 mOhms, -40℃~+85℃"
+		(property "Description" "PTR, PTC Resettable Fuse, 3A Hold, 1812, 6A Trip, 16V, 10mΩ, -40℃~+85℃"
 			(at 58.42 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -10522,7 +10522,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x01_Socket"
+		(property "Value" "54"
 			(at 33.0199 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -10556,7 +10556,7 @@
 				)
 			)
 		)
-		(property "Description" "Connector, 18650 battery, single row, 01x01"
+		(property "Description" "CON, Battery Clip, 18650, D16-19mm, 1POS"
 			(at 31.75 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -10721,7 +10721,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/10b101aabc31b8d52f24ab595abb1b9f.pdf?productCode=C2909362"
 			(at 72.39 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -10732,7 +10732,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 47Ω, 50V, 62.5mW, Thick Film, ±1%, ±100ppm/℃, 0402, -55℃~+155℃"
+		(property "Description" "RES, 47Ω, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 72.39 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -10892,7 +10892,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 			(at 89.8652 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -10903,7 +10903,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/65bc266350d348ca20afaa6e412e395a.pdf?productCode=C15525"
 			(at 88.9 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -10914,7 +10914,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap X5R, 10uF, 6.3V, ±20%, 0402"
+		(property "Description" "CAP, 10uF, 0402, X5R, 6.3V, ±20%"
 			(at 88.9 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -11006,7 +11006,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/1d2854f8f7e41640c81f7d67b290f570.pdf?productCode=C23692981"
 			(at 245.11 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -11017,7 +11017,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap X7R, 22uF, 10V, ±20%, 0805"
+		(property "Description" "CAP, 22uF, 0805, X7R, 10V, ±20%"
 			(at 245.11 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -11198,7 +11198,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 			(at 167.3352 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -11209,7 +11209,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/65bc266350d348ca20afaa6e412e395a.pdf?productCode=C15525"
 			(at 166.37 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -11220,7 +11220,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap X5R, 10uF, 6.3V, ±20%, 0402"
+		(property "Description" "CAP, 10uF, 0402, X5R, 6.3V, ±20%"
 			(at 166.37 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -11291,7 +11291,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x01_Socket"
+		(property "Value" "54"
 			(at 30.4801 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -11325,7 +11325,7 @@
 				)
 			)
 		)
-		(property "Description" "Connector, 18650 battery, single row, 01x01"
+		(property "Description" "CON, Battery Clip, 18650, D16-19mm, 1POS"
 			(at 31.75 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -11413,7 +11413,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/46d7760c582640714d605308a25a220a.pdf?productCode=C852736"
 			(at 27.94 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -11424,7 +11424,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 357Ω, 50V, 62.5mW, Thin Film, ±0.1%, ±25ppm/℃, 0402, -55℃~+155℃"
+		(property "Description" "RES, 357Ω, 0402, 62.5mW, ±0.1%, Thin Film, 50V, ±25ppm/℃, -55℃~+155℃"
 			(at 27.94 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -11653,7 +11653,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x01_Socket"
+		(property "Value" "54"
 			(at 24.1301 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -11687,7 +11687,7 @@
 				)
 			)
 		)
-		(property "Description" "Connector, 18650 battery, single row, 01x01"
+		(property "Description" "CON, Battery Clip, 18650, D16-19mm, 1POS"
 			(at 25.4 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -11785,7 +11785,7 @@
 				)
 			)
 		)
-		(property "Description" "IC, LiFePO4 Battery Charger for Solar-Powered System, 1A, SOIC-8-1EP"
+		(property "Description" "IC, Battery Charger, LiFePO4, Solar-Powered System, 1A, SOIC-8-EP"
 			(at 60.96 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -11909,7 +11909,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "IC-TPS61022"
+		(property "Value" "TPS61022RWUR"
 			(at 202.8033 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -11943,7 +11943,7 @@
 				)
 			)
 		)
-		(property "Description" "IC, Boost Converter, 8A, 0.5-5.5 V input, 2.2-5.5V output,  VQFN-7"
+		(property "Description" "PWR, DC-DC Boost, 0.5V~5.5V in, 2.2V~5.5V out, 8A, VQFN-7"
 			(at 200.66 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -12149,7 +12149,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/1d2854f8f7e41640c81f7d67b290f570.pdf?productCode=C23692981"
 			(at 229.87 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -12160,7 +12160,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap X7R, 22uF, 10V, ±20%, 0805"
+		(property "Description" "CAP, 22uF, 0805, X7R, 10V, ±20%"
 			(at 229.87 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -12272,7 +12272,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C27016"
 			(at 222.25 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -12283,7 +12283,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 732kΩ, 50V, 62.5mW, Thick Film, ±1%, ±100ppm/℃, 0402, -55℃~+155℃"
+		(property "Description" "RES, 732kΩ, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 222.25 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -12375,7 +12375,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/1d2854f8f7e41640c81f7d67b290f570.pdf?productCode=C23692981"
 			(at 237.49 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -12386,7 +12386,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap X7R, 22uF, 10V, ±20%, 0805"
+		(property "Description" "CAP, 22uF, 0805, X7R, 10V, ±20%"
 			(at 237.49 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -12500,7 +12500,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25905"
 			(at 66.04 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -12511,7 +12511,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 5.1kΩ, 50V, 62.5mW, Thick Film, ±100ppm/℃, ±5%, 0402, -55℃~+155℃"
+		(property "Description" "RES, 5.1kΩ, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 66.04 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -12522,7 +12522,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5356293"
+		(property "LCSC" "C25905"
 			(at 66.04 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -12533,7 +12533,7 @@
 				)
 			)
 		)
-		(property "PartNumber" "SC0402J5101F2ANRH"
+		(property "PartNumber" "0402WGF5101TCE"
 			(at 66.04 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -12836,7 +12836,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/a7dac5091d02b191b43074db769ad646.pdf?productCode=C188070"
 			(at 82.55 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -12847,7 +12847,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 10mΩ, 1W, ±1%, ±50ppm/℃, 1206, -55℃~+170℃"
+		(property "Description" "RES, 10mΩ, 1206, 1W, ±1%, ±50ppm/℃, -55℃~+170℃"
 			(at 82.55 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -12939,7 +12939,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/69a0b13bb60468952b1278d7d34ac836.pdf?productCode=C471404"
 			(at 96.52 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -12950,7 +12950,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap X7R, 470nF, 16V, ±10%, 0402"
+		(property "Description" "CAP, 470nF, 0402, X7R, 16V, ±10%"
 			(at 96.52 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -13031,7 +13031,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_1812_4532Metric_Pad1.30x3.40mm_HandSolder"
+		(property "Footprint" "YV:Fuse_1812_4532Metric_Pad1.30x3.40mm_HandSolder"
 			(at 23.622 156.21 90)
 			(hide yes)
 			(show_name no)
@@ -13053,7 +13053,7 @@
 				)
 			)
 		)
-		(property "Description" "Fuse Resettable, 3A I Hold, 6A I Trip, 10 mOhms, -40℃~+85℃"
+		(property "Description" "PTR, PTC Resettable Fuse, 3A Hold, 1812, 6A Trip, 16V, 10mΩ, -40℃~+85℃"
 			(at 25.4 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -13280,7 +13280,7 @@
 				)
 			)
 		)
-		(property "Value" "Blue 2.9V"
+		(property "Value" "GL0603UB01"
 			(at 43.942 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13301,7 +13301,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/45c5cd105e3ab7c59f36595a0874b906.pdf?productCode=C51933294"
 			(at 36.83 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -13312,7 +13312,7 @@
 				)
 			)
 		)
-		(property "Description" "LED Blue 120° 2.9V 20mA 460nm~469nm 72mcd Top-mount Water Clear 0603 -40℃~+85℃"
+		(property "Description" "LED, Blue, 0603, 2.9V, 20mA, 460nm~469nm, 72mcd, 120°, Top-mount, Water Clear, -40℃~+85℃"
 			(at 35.56 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -13394,7 +13394,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_1812_4532Metric_Pad1.30x3.40mm_HandSolder"
+		(property "Footprint" "YV:Fuse_1812_4532Metric_Pad1.30x3.40mm_HandSolder"
 			(at 29.972 156.21 90)
 			(hide yes)
 			(show_name no)
@@ -13416,7 +13416,7 @@
 				)
 			)
 		)
-		(property "Description" "Fuse Resettable, 3A I Hold, 6A I Trip, 10 mOhms, -40℃~+85℃"
+		(property "Description" "PTR, PTC Resettable Fuse, 3A Hold, 1812, 6A Trip, 16V, 10mΩ, -40℃~+85℃"
 			(at 31.75 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -13752,7 +13752,7 @@
 				)
 			)
 		)
-		(property "Description" "IC, LiFePO4 Battery Monitoring, 1x cell, 2.3V to 4.9V, 3.3V, 7uA, I2C, TDFN-10-EP, -40℃~+85℃"
+		(property "Description" "IC, Fuel Gauge, LiFePO4, 1 cell, 2.3V~4.9V, 7uA, I2C, TDFN-10-EP, -40℃~+85℃"
 			(at 102.616 124.714 0)
 			(hide yes)
 			(show_name no)
@@ -13869,7 +13869,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/71737f1a7e83111f777d631c86ab2dcb.pdf?productCode=C2088001"
 			(at 78.74 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -13880,7 +13880,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 1.18kΩ, 50V, 63mW, Thin Film Resistor, ±0.1%, ±25ppm/℃, 0402, -55℃~+155℃"
+		(property "Description" "RES, 1.18kΩ, 0402, 63mW, ±0.1%, Thin Film, 50V, ±25ppm/℃, -55℃~+155℃"
 			(at 78.74 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -13949,7 +13949,7 @@
 				)
 			)
 		)
-		(property "Value" "Green, 3.2V"
+		(property "Value" "GL0603UG01"
 			(at 44.958 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13970,7 +13970,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/6aa51d5de7e985239d9ee8560a86a092.pdf?productCode=C51933293"
 			(at 36.83 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -13981,7 +13981,7 @@
 				)
 			)
 		)
-		(property "Description" "LED Emerald Green 120° 20mA 3.2V 358mcd 510nm~531nm Top-mount Water Clear 0603 -40℃~+85℃"
+		(property "Description" "LED, Emerald Green, 0603, 3.2V, 20mA, 510nm~531nm, 358mcd, 120°, Top-mount, Water Clear, -40℃~+85℃"
 			(at 35.56 110.49 0)
 			(hide yes)
 			(show_name no)

@@ -6650,7 +6650,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C407713"
 			(at 228.6 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -6661,7 +6661,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 1.54MΩ, 50V, 62.5mW, Thick Film, ±1%, ±100ppm/℃, 0402, -55℃~+155℃"
+		(property "Description" "RES, 1.54MΩ, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 228.6 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -6751,7 +6751,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/10b101aabc31b8d52f24ab595abb1b9f.pdf?productCode=C2909320"
 			(at 228.6 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -6762,7 +6762,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 150kΩ, 50V, 62.5mW, Thick Film, ±1%, ±100ppm/℃, 0402, -55℃~+155℃"
+		(property "Description" "RES, 150kΩ, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 228.6 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -6854,7 +6854,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25744"
 			(at 229.87 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -6865,7 +6865,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 10kΩ, 50V, 62.5mW, Thick Film, ±1%, ±100ppm/℃, 0402, -55℃~+155℃"
+		(property "Description" "RES, 10kΩ, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 229.87 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -7137,7 +7137,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/e1fc490c6a90083061219982164ab892.pdf?productCode=C54864098"
 			(at 269.24 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -7148,7 +7148,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap Polymer Aluminum, 47uF, 25V, 1.7A@100kHz, ±20% SMD,  2000hrs@105℃ , D5xL5.9mm, -55℃~+125℃"
+		(property "Description" "CAP, 47uF, D5xL5.9mm, Polymer Aluminum, 25V, ±20%, 1.7A@100kHz, 2000hrs@105℃, -55℃~+125℃"
 			(at 269.24 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -7251,7 +7251,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b1266b0c87197fb3f02855f4cd0e28e3.pdf?productCode=C6119795"
 			(at 116.84 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -7262,7 +7262,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap, 4.7uF, X5R, 25V, ±20%, 0402"
+		(property "Description" "CAP, 4.7uF, 0402, X5R, 25V, ±20%"
 			(at 116.84 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -7467,7 +7467,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/71a9f8eccc4da164324d4a716182c5e3.pdf?productCode=C915854"
 			(at 170.18 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -7478,7 +7478,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap X7R, 220nF, 25V, ±10%, 0402"
+		(property "Description" "CAP, 220nF, 0402, X7R, 25V, ±10%"
 			(at 170.18 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -7637,7 +7637,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 			(at 77.1652 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -7648,7 +7648,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/65bc266350d348ca20afaa6e412e395a.pdf?productCode=C15525"
 			(at 76.2 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -7659,7 +7659,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap X5R, 10uF, 6.3V, ±20%, 0402"
+		(property "Description" "CAP, 10uF, 0402, X5R, 6.3V, ±20%"
 			(at 76.2 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -7728,7 +7728,7 @@
 				)
 			)
 		)
-		(property "Value" "2.9Ohms @ 1Mhz"
+		(property "Value" "2.9Ω @ 1MHz"
 			(at 260.35 36.576 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7749,7 +7749,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/cae57dc8a8ffe4be464573ea1b64bac0.pdf?productCode=C711211"
 			(at 260.35 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -7760,7 +7760,7 @@
 				)
 			)
 		)
-		(property "Description" "Ferrite Bead, 2.9Ω@1MHz, 4A, 14mΩ, ±30%, 2020"
+		(property "Description" "FBD, 2.9Ω@1MHz, 2020, 14mΩ, 4A, ±30%"
 			(at 260.35 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -8122,7 +8122,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor, 10uH, Heat 1.5A, Sat 1.8A, 125mΩ, ±20%, SMD, 5x5mm"
+		(property "Description" "IND, Power, 10uH, 5x5mm, 125mΩ, Irms 1.5A, Isat 1.8A, ±20%"
 			(at 210.82 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8225,7 +8225,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25744"
 			(at 186.69 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -8236,7 +8236,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 10kΩ, 50V, 62.5mW, Thick Film, ±1%, ±100ppm/℃, 0402, -55℃~+155℃"
+		(property "Description" "RES, 10kΩ, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 186.69 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -8350,7 +8350,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b1266b0c87197fb3f02855f4cd0e28e3.pdf?productCode=C6119795"
 			(at 250.19 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -8361,7 +8361,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap, 4.7uF, X5R, 25V, ±20%, 0402"
+		(property "Description" "CAP, 4.7uF, 0402, X5R, 25V, ±20%"
 			(at 250.19 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -8643,7 +8643,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b1266b0c87197fb3f02855f4cd0e28e3.pdf?productCode=C6119795"
 			(at 243.84 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -8654,7 +8654,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap, 4.7uF, X5R, 25V, ±20%, 0402"
+		(property "Description" "CAP, 4.7uF, 0402, X5R, 25V, ±20%"
 			(at 243.84 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -8756,7 +8756,7 @@
 				)
 			)
 		)
-		(property "Value" "2.9Ohms @ 1Mhz"
+		(property "Value" "2.9Ω @ 1MHz"
 			(at 149.86 101.346 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8777,7 +8777,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/cae57dc8a8ffe4be464573ea1b64bac0.pdf?productCode=C711211"
 			(at 149.86 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -8788,7 +8788,7 @@
 				)
 			)
 		)
-		(property "Description" "Ferrite Bead, 2.9Ω@1MHz, 4A, 14mΩ, ±30%, 2020"
+		(property "Description" "FBD, 2.9Ω@1MHz, 2020, 14mΩ, 4A, ±30%"
 			(at 149.86 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -8959,7 +8959,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS63700"
+		(property "Value" "TPS63700DRCR"
 			(at 196.85 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8969,7 +8969,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SON:Texas_S-PWSON-N10_ThermalVias"
+		(property "Footprint" "YV:Texas_DRC0010J_ThermalVias"
 			(at 234.95 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -8991,7 +8991,7 @@
 				)
 			)
 		)
-		(property "Description" "IC, Buck-Boost, Negative Adjustable, -15V to -2V 1 Output, 360mA, 10-VFDFN, -40C to 85C"
+		(property "Description" "PWR, DC-DC Inverting Buck-Boost, -2V~-15V out, 360mA, 10-VFDFN, -40℃~+85℃"
 			(at 262.128 121.666 0)
 			(hide yes)
 			(show_name no)
@@ -9013,7 +9013,7 @@
 				)
 			)
 		)
-		(property "PartNumber" "TPS63700DRDR"
+		(property "PartNumber" "TPS63700DRCR"
 			(at 194.31 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -9110,7 +9110,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/379bc411f7a5f714f4bd2d682331c50a.pdf?productCode=C1518204"
 			(at 184.15 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -9121,7 +9121,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap C0G, 4.7nF, 50V, ±5% 0402"
+		(property "Description" "CAP, 4.7nF, 0402, C0G, 50V, ±5%"
 			(at 184.15 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -9213,7 +9213,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b1266b0c87197fb3f02855f4cd0e28e3.pdf?productCode=C6119795"
 			(at 254 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -9224,7 +9224,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap, 4.7uF, X5R, 25V, ±20%, 0402"
+		(property "Description" "CAP, 4.7uF, 0402, X5R, 25V, ±20%"
 			(at 254 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -9405,7 +9405,7 @@
 				)
 			)
 		)
-		(property "Value" "2.9Ohms @ 1Mhz"
+		(property "Value" "2.9Ω @ 1MHz"
 			(at 262.89 115.316 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9426,7 +9426,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/cae57dc8a8ffe4be464573ea1b64bac0.pdf?productCode=C711211"
 			(at 262.89 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -9437,7 +9437,7 @@
 				)
 			)
 		)
-		(property "Description" "Ferrite Bead, 2.9Ω@1MHz, 4A, 14mΩ, ±30%, 2020"
+		(property "Description" "FBD, 2.9Ω@1MHz, 2020, 14mΩ, 4A, ±30%"
 			(at 262.89 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -9630,7 +9630,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b1266b0c87197fb3f02855f4cd0e28e3.pdf?productCode=C6119795"
 			(at 111.76 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -9641,7 +9641,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap, 4.7uF, X5R, 25V, ±20%, 0402"
+		(property "Description" "CAP, 4.7uF, 0402, X5R, 25V, ±20%"
 			(at 111.76 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -9855,7 +9855,7 @@
 				)
 			)
 		)
-		(property "Description" "IC, LDO, Vout 3.3V, drop 550mV, 1.5A, Low Noise,  SOT-223, -40℃~+125℃"
+		(property "Description" "PWR, LDO, 3.3V, 1.5A, Drop 550mV, Low Noise, SOT-223, -40℃~+125℃"
 			(at 55.88 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -10052,7 +10052,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/71a9f8eccc4da164324d4a716182c5e3.pdf?productCode=C915854"
 			(at 215.9 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -10063,7 +10063,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap X7R, 220nF, 25V, ±10%, 0402"
+		(property "Description" "CAP, 220nF, 0402, X7R, 25V, ±10%"
 			(at 215.9 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -10301,7 +10301,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 			(at 162.2552 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -10312,7 +10312,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/65bc266350d348ca20afaa6e412e395a.pdf?productCode=C15525"
 			(at 161.29 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -10323,7 +10323,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap X5R, 10uF, 6.3V, ±20%, 0402"
+		(property "Description" "CAP, 10uF, 0402, X5R, 6.3V, ±20%"
 			(at 161.29 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -10415,7 +10415,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/379bc411f7a5f714f4bd2d682331c50a.pdf?productCode=C1518204"
 			(at 241.3 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -10426,7 +10426,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap C0G, 4.7nF, 50V, ±5% 0402"
+		(property "Description" "CAP, 4.7nF, 0402, C0G, 50V, ±5%"
 			(at 241.3 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -10495,7 +10495,7 @@
 				)
 			)
 		)
-		(property "Value" "2.9Ohms @ 1Mhz"
+		(property "Value" "2.9Ω @ 1MHz"
 			(at 163.83 36.576 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10516,7 +10516,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/cae57dc8a8ffe4be464573ea1b64bac0.pdf?productCode=C711211"
 			(at 163.83 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -10527,7 +10527,7 @@
 				)
 			)
 		)
-		(property "Description" "Ferrite Bead, 2.9Ω@1MHz, 4A, 14mΩ, ±30%, 2020"
+		(property "Description" "FBD, 2.9Ω@1MHz, 2020, 14mΩ, 4A, ±30%"
 			(at 163.83 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -10720,7 +10720,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/10b101aabc31b8d52f24ab595abb1b9f.pdf?productCode=C2909393"
 			(at 229.87 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -10731,7 +10731,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 91kΩ, 50V, 62.5mW, Thick Film, ±1%, ±100ppm/℃, 0402, -55℃~+155℃"
+		(property "Description" "RES, 91kΩ, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 229.87 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -10812,7 +10812,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 			(at 53.0352 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -10823,7 +10823,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/65bc266350d348ca20afaa6e412e395a.pdf?productCode=C15525"
 			(at 52.07 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -10834,7 +10834,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap X5R, 10uF, 6.3V, ±20%, 0402"
+		(property "Description" "CAP, 10uF, 0402, X5R, 6.3V, ±20%"
 			(at 52.07 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -10935,7 +10935,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor, 10uH, Heat 1.5A, Sat 1.8A, 125mΩ, ±20%, SMD, 5x5mm"
+		(property "Description" "IND, Power, 10uH, 5x5mm, 125mΩ, Irms 1.5A, Isat 1.8A, ±20%"
 			(at 72.39 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -11037,7 +11037,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b1266b0c87197fb3f02855f4cd0e28e3.pdf?productCode=C6119795"
 			(at 121.92 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -11048,7 +11048,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap, 4.7uF, X5R, 25V, ±20%, 0402"
+		(property "Description" "CAP, 4.7uF, 0402, X5R, 25V, ±20%"
 			(at 121.92 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -11171,7 +11171,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25741"
 			(at 241.3 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -11182,7 +11182,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 100kΩ, 50V, 62.5mW, Thick Film, ±1%, ±100ppm/℃, 0402,  -55℃~+155℃"
+		(property "Description" "RES, 100kΩ, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 241.3 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -11275,7 +11275,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b1266b0c87197fb3f02855f4cd0e28e3.pdf?productCode=C6119795"
 			(at 238.76 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -11286,7 +11286,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap, 4.7uF, X5R, 25V, ±20%, 0402"
+		(property "Description" "CAP, 4.7uF, 0402, X5R, 25V, ±20%"
 			(at 238.76 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -11467,7 +11467,7 @@
 				)
 			)
 		)
-		(property "Value" "Diode-DK24"
+		(property "Value" "DSK24"
 			(at 219.3925 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -11489,7 +11489,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/9bfcfb61be82dd0a0795b8336c9e8faf.pdf?productCode=C22466352"
 			(at 219.71 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -11500,7 +11500,7 @@
 				)
 			)
 		)
-		(property "Description" "Diode Schottky, 2A, 40V, 500uA@40V, 50A, 550mV@2A, Standalone SOD-123FL, -55℃~+125℃"
+		(property "Description" "DIO, Schottky, SOD-123FL, 2A, 40V, Vf 550mV@2A, Ir 500uA@40V, Ifsm 50A, -55℃~+125℃"
 			(at 219.71 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -11624,7 +11624,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/4eca2bb4b507f1633db47e922d632b95.pdf?productCode=C513681"
 			(at 236.22 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -11635,7 +11635,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap C0G, 10pF, 50V, ±1%, 0402"
+		(property "Description" "CAP, 10pF, 0402, C0G, 50V, ±1%"
 			(at 236.22 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -11716,7 +11716,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 			(at 176.2252 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -11727,7 +11727,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/65bc266350d348ca20afaa6e412e395a.pdf?productCode=C15525"
 			(at 175.26 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -11738,7 +11738,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap X5R, 10uF, 6.3V, ±20%, 0402"
+		(property "Description" "CAP, 10uF, 0402, X5R, 6.3V, ±20%"
 			(at 175.26 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -11839,7 +11839,7 @@
 				)
 			)
 		)
-		(property "Description" "IC, Buck-Boost, Flyback, 3V-18V to 3V-38V, 1 Output, 960mA"
+		(property "Description" "PWR, DC-DC Boost/Flyback/SEPIC, 3V~18V in, 3V~38V out, 960mA, WSON-6 (2x2)"
 			(at 200.66 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -11924,7 +11924,7 @@
 				)
 			)
 		)
-		(property "Value" "Diode-DK24"
+		(property "Value" "DSK24"
 			(at 220.0275 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -11946,7 +11946,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/9bfcfb61be82dd0a0795b8336c9e8faf.pdf?productCode=C22466352"
 			(at 219.71 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -11957,7 +11957,7 @@
 				)
 			)
 		)
-		(property "Description" "Diode Schottky, 2A, 40V, 500uA@40V, 50A, 550mV@2A, Standalone SOD-123FL, -55℃~+125℃"
+		(property "Description" "DIO, Schottky, SOD-123FL, 2A, 40V, Vf 550mV@2A, Ir 500uA@40V, Ifsm 50A, -55℃~+125℃"
 			(at 219.71 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -12081,7 +12081,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/379bc411f7a5f714f4bd2d682331c50a.pdf?productCode=C1518204"
 			(at 186.69 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -12092,7 +12092,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap C0G, 4.7nF, 50V, ±5% 0402"
+		(property "Description" "CAP, 4.7nF, 0402, C0G, 50V, ±5%"
 			(at 186.69 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -12260,7 +12260,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/10b101aabc31b8d52f24ab595abb1b9f.pdf?productCode=C2906862"
 			(at 170.18 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -12271,7 +12271,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 10Ω, 50V, 62.5mW, Thick Film, ±1%, ±100ppm/℃, 0402, -55℃~+155℃"
+		(property "Description" "RES, 10Ω, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 170.18 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -12521,7 +12521,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/e1fc490c6a90083061219982164ab892.pdf?productCode=C54864098"
 			(at 271.78 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -12532,7 +12532,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap Polymer Aluminum, 47uF, 25V, 1.7A@100kHz, ±20% SMD,  2000hrs@105℃ , D5xL5.9mm, -55℃~+125℃"
+		(property "Description" "CAP, 47uF, D5xL5.9mm, Polymer Aluminum, 25V, ±20%, 1.7A@100kHz, 2000hrs@105℃, -55℃~+125℃"
 			(at 271.78 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -12802,7 +12802,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor, 10uH, Heat 1.5A, Sat 1.8A, 125mΩ, ±20%, SMD, 5x5mm"
+		(property "Description" "IND, Power, 10uH, 5x5mm, 125mΩ, Irms 1.5A, Isat 1.8A, ±20%"
 			(at 200.66 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -13063,7 +13063,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b1266b0c87197fb3f02855f4cd0e28e3.pdf?productCode=C6119795"
 			(at 106.68 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -13074,7 +13074,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap, 4.7uF, X5R, 25V, ±20%, 0402"
+		(property "Description" "CAP, 4.7uF, 0402, X5R, 25V, ±20%"
 			(at 106.68 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -13267,7 +13267,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 			(at 36.5252 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -13278,7 +13278,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/65bc266350d348ca20afaa6e412e395a.pdf?productCode=C15525"
 			(at 35.56 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -13289,7 +13289,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap X5R, 10uF, 6.3V, ±20%, 0402"
+		(property "Description" "CAP, 10uF, 0402, X5R, 6.3V, ±20%"
 			(at 35.56 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -13381,7 +13381,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/46d7760c582640714d605308a25a220a.pdf?productCode=C852720"
 			(at 95.25 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -13392,7 +13392,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 31.6kΩ, 50V, 62.5mW, Thin Film, Resistor ±0.1%, ±25ppm/℃, 0402, -55℃~+155℃"
+		(property "Description" "RES, 31.6kΩ, 0402, 62.5mW, ±0.1%, Thin Film, 50V, ±25ppm/℃, -55℃~+155℃"
 			(at 95.25 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -13482,7 +13482,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C27016"
 			(at 95.25 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -13493,7 +13493,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 732kΩ, 50V, 62.5mW, Thick Film, ±1%, ±100ppm/℃, 0402, -55℃~+155℃"
+		(property "Description" "RES, 732kΩ, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 95.25 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -13586,7 +13586,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b1266b0c87197fb3f02855f4cd0e28e3.pdf?productCode=C6119795"
 			(at 248.92 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -13597,7 +13597,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap, 4.7uF, X5R, 25V, ±20%, 0402"
+		(property "Description" "CAP, 4.7uF, 0402, X5R, 25V, ±20%"
 			(at 248.92 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -13778,7 +13778,7 @@
 				)
 			)
 		)
-		(property "Value" "Diode-DK24"
+		(property "Value" "DSK24"
 			(at 89.2175 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -13800,7 +13800,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/9bfcfb61be82dd0a0795b8336c9e8faf.pdf?productCode=C22466352"
 			(at 88.9 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -13811,7 +13811,7 @@
 				)
 			)
 		)
-		(property "Description" "Diode Schottky, 2A, 40V, 500uA@40V, 50A, 550mV@2A, Standalone SOD-123FL, -55℃~+125℃"
+		(property "Description" "DIO, Schottky, SOD-123FL, 2A, 40V, Vf 550mV@2A, Ir 500uA@40V, Ifsm 50A, -55℃~+125℃"
 			(at 88.9 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -13946,7 +13946,7 @@
 				)
 			)
 		)
-		(property "Description" "IC, Step Up Converter, 1.2MHz 2A , 2-24V Vin, 28V Vout, 4A current limit, 1.2MHz, SOT23-6"
+		(property "Description" "PWR, DC-DC Boost, 2V~24V in, 28V out, 2A, 4A current limit, 1.2MHz, SOT-23-6"
 			(at 72.39 48.26 0)
 			(hide yes)
 			(show_name no)

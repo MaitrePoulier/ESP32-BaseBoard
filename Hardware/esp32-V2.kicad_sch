@@ -8431,7 +8431,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x08_F_Header"
+		(property "Value" "PM254-1-08-Z-8.5"
 			(at 111.76 180.3399 0)
 			(hide yes)
 			(show_name no)
@@ -8454,7 +8454,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/87e2b5b113f4df247d2b8d5758217346.pdf?productCode=C2897371"
 			(at 109.22 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -8465,7 +8465,7 @@
 				)
 			)
 		)
-		(property "Description" "Connector, Female Header, 8POS, 2.54mm, SINGLE ROW, TH"
+		(property "Description" "CON, Female Header, 8POS, 2.54mm, Single Row, TH"
 			(at 109.22 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -8551,7 +8551,7 @@
 				)
 			)
 		)
-		(property "Value" "SW-000001"
+		(property "Value" "B3F-3105"
 			(at 266.7 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -8573,7 +8573,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/9be52e592702e0fadbb2cd2dc347ed83.pdf?productCode=C397284"
 			(at 266.7 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -8584,7 +8584,7 @@
 				)
 			)
 		)
-		(property "Description" "Button, Push, 100,000 cycles, 2.6N, 24V, 50mA, 6mm x 6mm, Right Angle, Round Button, SPST-NO, DIP, Tactile Switches, -25℃~+70℃"
+		(property "Description" "SWT, Tactile Push Button, SPST-NO, 6x6mm, Right Angle, TH, 24V, 50mA, 2.6N, 100,000 cycles, -25℃~+70℃"
 			(at 266.7 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -8708,7 +8708,7 @@
 				)
 			)
 		)
-		(property "Description" "IC, SOC,  ESP32-S31, 54 GPIOs, 16MB Flash, 16MB PSRAM, PCB antenna, -40 to 85C"
+		(property "Description" "IC, SoC Module, ESP32-S31, 54 GPIO, 16MB Flash, 16MB PSRAM, PCB Antenna, -40℃~+85℃"
 			(at 96.52 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -9090,7 +9090,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25741"
 			(at 203.2 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -9101,7 +9101,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 100kΩ, 50V, 62.5mW, Thick Film, ±1%, ±100ppm/℃, 0402,  -55℃~+155℃"
+		(property "Description" "RES, 100kΩ, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 203.2 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -9170,7 +9170,7 @@
 				)
 			)
 		)
-		(property "Value" "SW-000001"
+		(property "Value" "B3F-3105"
 			(at 267.97 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -9192,7 +9192,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/9be52e592702e0fadbb2cd2dc347ed83.pdf?productCode=C397284"
 			(at 267.97 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -9203,7 +9203,7 @@
 				)
 			)
 		)
-		(property "Description" "Button, Push, 100,000 cycles, 2.6N, 24V, 50mA, 6mm x 6mm, Right Angle, Round Button, SPST-NO, DIP, Tactile Switches, -25℃~+70℃"
+		(property "Description" "SWT, Tactile Push Button, SPST-NO, 6x6mm, Right Angle, TH, 24V, 50mA, 2.6N, 100,000 cycles, -25℃~+70℃"
 			(at 267.97 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -9395,7 +9395,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/36050ad7ac930df9ea716c9326971540.pdf?productCode=C2167623"
 			(at 256.54 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -9406,7 +9406,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap,1nF, COG, 50V, ±2%, 0402"
+		(property "Description" "CAP, 1nF, 0402, C0G, 50V, ±2%"
 			(at 256.54 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -9611,7 +9611,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/87e2b5b113f4df247d2b8d5758217346.pdf?productCode=C2897380"
 			(at 29.21 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -9622,7 +9622,7 @@
 				)
 			)
 		)
-		(property "Description" "Connector, Female Header, 17POS, 2.54mm, SINGLE ROW, TH"
+		(property "Description" "CON, Female Header, 17POS, 2.54mm, Single Row, TH"
 			(at 29.21 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -10007,7 +10007,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point, PCB pad"
 			(at 151.13 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -10399,7 +10399,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point, PCB pad"
 			(at 153.67 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -10544,7 +10544,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/36050ad7ac930df9ea716c9326971540.pdf?productCode=C2167623"
 			(at 259.08 127 0)
 			(hide yes)
 			(show_name no)
@@ -10555,7 +10555,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap,1nF, COG, 50V, ±2%, 0402"
+		(property "Description" "CAP, 1nF, 0402, C0G, 50V, ±2%"
 			(at 259.08 127 0)
 			(hide yes)
 			(show_name no)
@@ -10758,7 +10758,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25741"
 			(at 102.87 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -10769,7 +10769,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 100kΩ, 50V, 62.5mW, Thick Film, ±1%, ±100ppm/℃, 0402,  -55℃~+155℃"
+		(property "Description" "RES, 100kΩ, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 102.87 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -10873,7 +10873,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point, PCB pad"
 			(at 163.83 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -11086,7 +11086,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
 			(at 82.2452 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -11097,7 +11097,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/65bc266350d348ca20afaa6e412e395a.pdf?productCode=C15525"
 			(at 81.28 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -11108,7 +11108,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap X5R, 10uF, 6.3V, ±20%, 0402"
+		(property "Description" "CAP, 10uF, 0402, X5R, 6.3V, ±20%"
 			(at 81.28 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -11277,7 +11277,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25741"
 			(at 199.39 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -11288,7 +11288,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, 100kΩ, 50V, 62.5mW, Thick Film, ±1%, ±100ppm/℃, 0402,  -55℃~+155℃"
+		(property "Description" "RES, 100kΩ, 0402, 62.5mW, ±1%, Thick Film, 50V, ±100ppm/℃, -55℃~+155℃"
 			(at 199.39 29.21 0)
 			(hide yes)
 			(show_name no)
